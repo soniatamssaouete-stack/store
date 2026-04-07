@@ -1,0 +1,112 @@
+/* Style global */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* En-tête */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #333;
+  color: #fff;
+  padding: 1rem;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Section Produits */
+.produits {
+  padding: 2rem;
+  text-align: center;
+}
+
+.grid-produits {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.produit {
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 8px;
+  background: #f9f9f9;
+  transition: transform 0.3s;
+}
+
+.produit:hover {
+  transform: scale(1.05);
+}
+
+.produit img {
+  max-width: 100%;
+  border-radius: 5px;
+}
+
+.produit button {
+  background: #333;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1rem;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.produit button:hover {
+  background: #555;
+}
+
+/* Pied de page */
+footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Requêtes média pour réactivité */
+@media (max-width: 1024px) {
+  .grid-produits {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .grid-produits {
+    grid-template-columns: 1fr;
+  }
+}
